@@ -5,7 +5,7 @@ edition = "2021"
 authors = ["anorak999"]
 description = "A simple, minimal GUI unit converter application built with Rust and Egui"
 license = "MIT"
-repository = "https://github.com/anorak999/convy"
+repository = "https://github.com/Himath-Rajapaksha/convy"
 keywords = ["gui", "converter", "units", "egui"]
 categories = ["gui"]
 

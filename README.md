@@ -19,7 +19,7 @@ A simple, minimal GUI unit converter application built with Rust and Egui.
 
 2. Clone this repository:
    ```bash
-   git clone https://github.com/anorak999/convy.git
+   git clone https://github.com/Himath-Rajapaksha/convy.git
    cd convy
    ```
 
@@ -39,7 +39,7 @@ A simple, minimal GUI unit converter application built with Rust and Egui.
 
 ## Author
 
-[anorak999](https://github.com/anorak999)
+[anorak999](https://github.com/Himath-Rajapaksha)
 
 ## License
 
